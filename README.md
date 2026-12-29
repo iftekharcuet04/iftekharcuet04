@@ -1,6 +1,6 @@
 # Hi, I'm Iftekhar
 
-I am a **Senior Backend-focused Full Stack Developer** with over **8 years of experience** building scalable systems, automating social media workflows, and integrating complex third-party APIs. My core stack includes **Node.js, NestJS, Laravel, React, and Redis**, with a core focus on performance optimization, service architecture, and high-throughput automation.
+I am a **Backend-focused Full Stack Developer** with over **8 years of experience** building scalable systems, automating social media workflows, and integrating complex third-party APIs. My core stack includes **Node.js, NestJS, Laravel, React, and Redis**, with a core focus on performance optimization, service architecture, and high-throughput automation.
 
 🌱 **Also exploring:** distributed, message-driven architecture patterns at scale
 
