@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/github-profile-banner.png"
+  <img src="assets/github-profile-banner1.jpg"
        alt="Md. Iftekharul Islam - Software Engineer"
        width="100%" />
 </div>
