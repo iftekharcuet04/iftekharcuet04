@@ -34,12 +34,6 @@ A Laravel API and React starter with layered services and repositories. User and
 
 An early-stage Laravel project for school grading and results. The schema covers schools, subjects, attendance, and marks; the implemented API includes login and a student result calculation endpoint. The frontend remains a scaffold.
 
-## GitHub activity
-
-![GitHub statistics](https://github-readme-stats-fast.vercel.app/api?username=iftekharcuet04&hide_border=true)
-
-![GitHub contribution streak](https://streak-stats.demolab.com?user=iftekharcuet04&hide_border=true)
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/md-iftekharul-islam-backend) · [Email](mailto:iftekharcuet04@gmail.com) · [GitHub](https://github.com/iftekharcuet04)
