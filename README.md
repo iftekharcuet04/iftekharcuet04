@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="assets/github-profile-banner.png"
+       alt="Md. Iftekharul Islam - Senior Backend Software Engineer"
+       width="100%" />
+</div>
 # Md. Iftekharul Islam
 
 **Software Engineer** · Node.js · NestJS · TypeScript
